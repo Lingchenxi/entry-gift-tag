@@ -1,21 +1,12 @@
-// Strangest gift tag rewrite, round two entry.
-// Previous round ranked 1474 of 2092, paid to three.
-// Sixteen fresh candidates were written this round.
-// The wrapped-in-the-car tag won the set.
-// To Dad opens in true gift-tag format.
-// From the child who wrapped this in the car confesses.
-// Contents guess keeps the mystery alive.
-// Shake gently is the classic fragile warning twist.
-// Family chaos in one breath, tag-sized.
-// Under the character limit with room to spare.
-// Batteries and vibes was the runner-up angle.
-// Revision one: car wrapping kept as confession.
-// Revision two: wording locked, no extra clauses.
-// Final check: one tag, stands alone, done.
-// Edit one this session: car wrapping confirmed.
-// Edit two this session: final tag locked for submission.
+// Gift tag final rewrite after round two.
+// Sixteen candidates, scissors mystery won.
+// Tag format keeps the microfiction tight.
+// A message from a past self adds time travel.
+// The apology to Dad lands the punchline.
+// Revision one: year kept, scissors kept.
+// Revision two: final tag locked for submission.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "To: Dad. From: The child who wrapped this in the car. Contents: guess, but shake gently.";
+  "To: Whoever finds this. From: 2024 me. I hid the good scissors in here. Sorry, Dad.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
